@@ -1,7 +1,21 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-10T18:16:08.155Z",
+  "updatedAt": "2026-12-11T09:17:06.341Z",
   "articles": [
+    {
+      "title": "How one writer explored what brain rot does to us",
+      "link": "https://www.snexplores.org/article/writer-explored-what-brain-rot-does",
+      "published": "2026-12-10T11:30:00.000Z",
+      "snippet": "Kathryn Hulick’s award-winning writing on tech and AI aims to help people build a healthy relationship with their devices.",
+      "summary": null
+    },
+    {
+      "title": "Is the Southwest’s megadrought here to stay?",
+      "link": "https://www.snexplores.org/article/us-southwest-megadrought-climate",
+      "published": "2026-12-10T11:30:00.000Z",
+      "snippet": "After experiencing a historic drought lasting more than a quarter century, this vast region might face a long stretch of even drier years ahead.",
+      "summary": null
+    },
     {
       "title": "How one writer explored what brain rot does to us",
       "link": "https://www.snexplores.org/article/writer-explored-what-brain-rot-does",
@@ -31,17 +45,10 @@
       "summary": null
     },
     {
-      "title": "Meet the ‘fire amoeba,’ which thrives in record-breaking heat",
-      "link": "https://www.snexplores.org/article/fire-amoeba-heat-record",
-      "published": "2026-12-08T11:30:00.000Z",
-      "snippet": "Able to reproduce at 145 °F, the amoeba breaks the heat-tolerance record for eukaryotes — a domain of life that also includes plants, animals and fungi.",
-      "summary": null
-    },
-    {
-      "title": "Let’s learn about fireworks chemistry",
-      "link": "https://www.snexplores.org/article/lets-learn-about-fireworks-chemistry",
-      "published": "2026-12-08T11:30:00.000Z",
-      "snippet": "Why are some fireworks big booms of red sparks, while others are whistling ribbons of blue? Chemistry.",
+      "title": "Watch these tiny snakes cartwheel to escape danger",
+      "link": "https://www.snexplores.org/article/video-tiny-snakes-cartwheel",
+      "published": "2026-12-09T11:30:00.000Z",
+      "snippet": "New videos offer a closer look at a rare escape behavior in some small Southeast Asian snakes.",
       "summary": null
     },
     {
@@ -77,13 +84,6 @@
       "link": "https://www.snexplores.org/article/fire-amoeba-heat-record",
       "published": "2026-12-08T11:30:00.000Z",
       "snippet": "Able to reproduce at 145 °F, the amoeba breaks the heat-tolerance record for eukaryotes — a domain of life that also includes plants, animals and fungi.",
-      "summary": null
-    },
-    {
-      "title": "Let’s learn about fireworks chemistry",
-      "link": "https://www.snexplores.org/article/lets-learn-about-fireworks-chemistry",
-      "published": "2026-12-08T11:30:00.000Z",
-      "snippet": "Why are some fireworks big booms of red sparks, while others are whistling ribbons of blue? Chemistry.",
       "summary": null
     }
   ]
